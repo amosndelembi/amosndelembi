@@ -1,212 +1,201 @@
+<!-- ============================================================= -->
+<!--          NICHOLAUS NUNGU WAROBI - GitHub Profile              -->
+<!--          Theme: Matrix / Terminal Green (Fully Animated)      -->
+<!-- ============================================================= -->
+
+<!-- ANIMATED TOP BORDER -->
+<img width="100%" src="./border-top.svg" alt="" />
+
+<table width="100%">
+<tr>
+<td>
+
+<!-- ======================= BANNER ======================= -->
 <div align="center">
 
-<!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:111827,100:2563EB&height=220&section=header&text=Amos%20Ndelembi&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38"/>
-
-<!-- Typing Animation -->
-<a href="https://github.com/amosndelembi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Software+Developer;Full+Stack+Development+Enthusiast;Building+Modern+Web+Applications;Always+Learning+New+Technologies" alt="Typing SVG"/>
+<a href="https://github.com/Nicholauswarobi">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003b00,100:00ff41&height=280&section=header&text=NICHOLAUS%20NUNGU&fontSize=52&fontColor=00ff41&animation=fadeIn&fontAlignY=40&desc=FULLSTACK%20DEVELOPER&descAlignY=60&descSize=26&descColor=7dffa0" alt="banner" />
 </a>
 
 <br/>
 
-<!-- Profile Badges -->
-![Profile Views](https://komarev.com/ghpvc/?username=amosndelembi&label=PROFILE+VIEWS&color=2563eb&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/amosndelembi?label=FOLLOWERS&style=for-the-badge&color=2563eb&logo=github)
-![License](https://img.shields.io/badge/LICENSE-Not%20Specified-111827?style=for-the-badge)
-![Location](https://img.shields.io/badge/LOCATION-Tanzania-111827?style=for-the-badge&logo=googlemaps&logoColor=white)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=38&pause=1000&color=00FF41&center=true&vCenter=true&width=800&height=70&lines=Hi%2C+I'm+Nicholaus+Nungu+%F0%9F%91%8B" alt="typing name" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=800&color=7DFFA0&center=true&vCenter=true&width=750&height=45&lines=Fullstack+Developer+%F0%9F%92%BB;Problem+Solver+%F0%9F%A7%A9;Open-Source+Enthusiast+%F0%9F%92%9A;Technology+Lover+%E2%9A%A1;Always+Building%2C+Always+Learning+%F0%9F%94%A5" alt="typing roles" />
 
 </div>
 
----
+<!-- ANIMATED DIVIDER -->
+<img width="100%" src="./divider.svg" alt="" />
 
-## 👨‍💻 About Me
-
-Hi there! I'm **Amos Ndelembi**, a passionate software developer interested in building modern, scalable, and user-friendly digital solutions.
-
-I enjoy working with frontend and backend technologies, exploring new tools, and continuously improving my software development skills.
-
-- 💻 Passionate about Full Stack Development.
-- 🌱 Continuously learning new technologies.
-- 🚀 Interested in building innovative software solutions.
-- 🤝 Open to collaboration and open-source projects.
-- 🌍 Based in Tanzania.
-- 🎯 Focused on writing clean and maintainable code.
-
----
-
-## 📊 Developer Overview
-
+<!-- ======================= BADGES ======================= -->
 <div align="center">
 
-![Commits](https://img.shields.io/badge/Commits-GitHub-111827?style=for-the-badge&logo=git&logoColor=white)
-![Stars](https://img.shields.io/github/stars/amosndelembi?style=for-the-badge&logo=github&color=111827&label=Stars)
-![Pull Requests](https://img.shields.io/badge/Pull%20Requests-GitHub-111827?style=for-the-badge&logo=github)
-![Reviews](https://img.shields.io/badge/Code%20Reviews-GitHub-111827?style=for-the-badge&logo=github)
-![Repositories](https://img.shields.io/badge/Repositories-View%20Profile-111827?style=for-the-badge&logo=github)
-![Experience](https://img.shields.io/badge/Experience-Developer-111827?style=for-the-badge)
-![Languages](https://img.shields.io/badge/Languages-4-111827?style=for-the-badge&logo=code)
+<img src="https://komarev.com/ghpvc/?username=Nicholauswarobi&label=PROFILE%20VIEWS&color=00ff41&style=for-the-badge&labelColor=0a0f0a" alt="views" />
+<img src="https://img.shields.io/badge/LICENSE-MIT-00ff41?style=for-the-badge&labelColor=0a0f0a" alt="license" />
+<a href="https://github.com/Nicholauswarobi?tab=followers">
+  <img src="https://img.shields.io/github/followers/Nicholauswarobi?label=FOLLOWERS&style=for-the-badge&color=00ff41&labelColor=0a0f0a&logo=github" alt="followers" />
+</a>
+<img src="https://img.shields.io/badge/MBEYA%2C%20TANZANIA%20%F0%9F%87%B9%F0%9F%87%BF-00b32c?style=for-the-badge&labelColor=0a0f0a" alt="location" />
 
 </div>
 
----
+<!-- ANIMATED DIVIDER -->
+<img width="100%" src="./divider.svg" alt="" />
 
-## 🛠️ Languages & Tools
-
-### Programming Languages
-
-<div align="left">
-
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=1572B6)
-
-</div>
-
-### Frameworks & Libraries
-
-<div align="left">
-
-![Django](https://img.shields.io/badge/Django-000000?style=for-the-badge&logo=django&logoColor=44B78B)
-![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-
-</div>
-
-### IDEs & Code Editors
-
-<div align="left">
-
-![VS Code](https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-![Qwen](https://img.shields.io/badge/Qwen-000000?style=for-the-badge&logo=alibabacloud&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=21D789)
-
-</div>
-
-### Version Control & Development Tools
-
-<div align="left">
-
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
-### Databases & Cloud Services
-
-<div align="left">
-
-![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Supabase](https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
-![Neon](https://img.shields.io/badge/Neon-000000?style=for-the-badge&logo=neon&logoColor=00E599)
-![Firebase](https://img.shields.io/badge/Firebase-000000?style=for-the-badge&logo=firebase&logoColor=FFCA28)
-
-</div>
-
----
-
-## 📈 GitHub Statistics
-
+<!-- ======================= TROPHY ROW (animated glow, never breaks) ======================= -->
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=amosndelembi&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats"/>
+<img width="100%" src="./trophies.svg" alt="trophies" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amosndelembi&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top Languages"/>
+</div>
+
+<!-- ANIMATED DIVIDER -->
+<img width="100%" src="./divider.svg" alt="" />
+
+<!-- ======================= ABOUT ME ======================= -->
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00FF41&center=true&vCenter=true&width=450&height=50&lines=%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB+About+Me" alt="about title" />
+
+> 🚀 &nbsp;Passionate software developer and technology enthusiast.  
+> I love coding, solving complex problems, and creating innovative solutions.  
+> My goal is to contribute to open-source projects and build impactful applications.
+>
+> 💡 &nbsp;*"Programming is a mindset of a programmer."*
+
+</div>
+
+<!-- ANIMATED DIVIDER -->
+<img width="100%" src="./divider.svg" alt="" />
+
+<!-- ======================= TOOLS TABLE ======================= -->
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00FF41&center=true&vCenter=true&width=550&height=50&lines=%F0%9F%9B%A0%EF%B8%8F+Languages+%26+Tools" alt="tools title" />
+
+<table>
+<tr>
+<th>💻 Languages</th>
+<th>🧩 Frameworks</th>
+<th>📝 IDEs</th>
+<th>⚙️ Tools</th>
+<th>💾 Databases</th>
+</tr>
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=python" width="42" title="Python"/>
+<img src="https://skillicons.dev/icons?i=js" width="42" title="JavaScript"/>
+<img src="https://skillicons.dev/icons?i=cpp" width="42" title="C++"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=html" width="42" title="HTML"/>
+<img src="https://skillicons.dev/icons?i=css" width="42" title="CSS"/>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=django" width="42" title="Django"/>
+<img src="https://skillicons.dev/icons?i=react" width="42" title="React"/>
+<img src="https://skillicons.dev/icons?i=vue" width="42" title="Vue"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=next" width="42" title="Next.js"/>
+<img src="https://skillicons.dev/icons?i=flutter" width="42" title="Flutter"/>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=vscode" width="42" title="VS Code"/>
+<img src="https://skillicons.dev/icons?i=androidstudio" width="42" title="Android Studio"/>
+<img src="https://skillicons.dev/icons?i=pycharm" width="42" title="PyCharm"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=qt" width="42" title="Qt Creator"/>
+<img src="https://skillicons.dev/icons?i=idea" width="42" title="IntelliJ IDEA"/>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=git" width="42" title="Git"/>
+<img src="https://skillicons.dev/icons?i=github" width="42" title="GitHub"/>
+<img src="https://skillicons.dev/icons?i=nodejs" width="42" title="Node.js"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=cmake" width="42" title="CMake"/>
+<img src="https://skillicons.dev/icons?i=tailwind" width="42" title="Tailwind"/>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=postgres" width="42" title="PostgreSQL"/>
+<img src="https://skillicons.dev/icons?i=mysql" width="42" title="MySQL"/>
+<img src="https://skillicons.dev/icons?i=firebase" width="42" title="Firebase"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=supabase" width="42" title="Supabase"/>
+<img src="https://avatars.githubusercontent.com/u/77690634?s=200&v=4" width="42" title="Neon"/>
+</td>
+</tr>
+</table>
+
+</div>
+
+<!-- ANIMATED DIVIDER -->
+<img width="100%" src="./divider.svg" alt="" />
+
+<!-- ======================= GITHUB STATS ======================= -->
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00FF41&center=true&vCenter=true&width=450&height=50&lines=%F0%9F%93%8A+GitHub+Stats" alt="stats title" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nicholauswarobi&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0a0f0a&title_color=00ff41&icon_color=00ff41&text_color=7dffa0" alt="stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nicholauswarobi&layout=compact&langs_count=8&hide_border=true&bg_color=0a0f0a&title_color=00ff41&text_color=7dffa0" alt="top langs" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=amosndelembi&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
+<img width="70%" src="https://streak-stats.demolab.com/?user=Nicholauswarobi&hide_border=true&background=0a0f0a&stroke=00b32c&ring=00ff41&fire=00ff41&currStreakLabel=7dffa0&sideLabels=7dffa0&dates=4c9a5f&sideNums=00ff41&currStreakNum=00ff41&dayLabels=00ff41" alt="streak" />
 
 </div>
 
----
+<!-- ANIMATED DIVIDER -->
+<img width="100%" src="./divider.svg" alt="" />
 
-## 📋 GitHub Profile Summary
+<!-- ======================= ACTIVITY GRAPH ======================= -->
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00FF41&center=true&vCenter=true&width=600&height=50&lines=%F0%9F%93%88+Contribution+Activity" alt="activity title" />
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nicholauswarobi&bg_color=0a0f0a&color=00ff41&line=00ff41&point=7dffa0&area=true&hide_border=true" alt="activity" />
+
+</div>
+
+<!-- ANIMATED DIVIDER -->
+<img width="100%" src="./divider.svg" alt="" />
+
+<!-- ======================= SNAKE ======================= -->
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00FF41&center=true&vCenter=true&width=500&height=50&lines=%F0%9F%90%8D+Contribution+Snake" alt="snake title" />
+
+<img width="98%" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="snake" />
+
+</div>
+
+<!-- ANIMATED DIVIDER -->
+<img width="100%" src="./divider.svg" alt="" />
+
+<!-- ======================= CONNECT ======================= -->
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00FF41&center=true&vCenter=true&width=500&height=50&lines=%F0%9F%8C%90+Connect+With+Me" alt="connect title" />
+
+<br/>
+
+<a href="https://www.instagram.com/nungu_nw?igsh=ZGUzMzM3NWJiOQ==">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram" />
+</a>
+<a href="https://github.com/Nicholauswarobi">
+  <img src="https://img.shields.io/badge/GitHub-0a0f0a?style=for-the-badge&logo=github&logoColor=00ff41" alt="github" />
+</a>
+<a href="https://www.linkedin.com/in/nicholaus-nungu-3884b8365">
+  <img src="https://img.shields.io/badge/LinkedIn-00b32c?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
+</a>
+
+</div>
+
+<br/>
 
 <div align="center">
 
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amosndelembi&theme=github_dark"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amosndelembi&theme=github_dark"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amosndelembi&theme=github_dark"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amosndelembi&theme=github_dark"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amosndelembi&theme=github_dark&utcOffset=3"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:003b00,100:000000&height=120&section=footer&text=Thanks%20for%20visiting%20%E2%AD%90&fontSize=20&fontColor=00ff41&animation=twinkling" alt="footer" />
 
 </div>
 
----
+</td>
+</tr>
+</table>
 
-## 📉 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amosndelembi&bg_color=0d1117&color=60a5fa&line=2563eb&point=ffffff&area=true&hide_border=true" alt="Contribution Graph"/>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amosndelembi/amosndelembi/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amosndelembi/amosndelembi/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/amosndelembi/amosndelembi/output/github-contribution-grid-snake.svg"/>
-</picture>
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-  <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
-</a>
-
-<a href="YOUR_INSTAGRAM_URL">
-  <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=E4405F"/>
-</a>
-
-<a href="YOUR_WHATSAPP_URL">
-  <img src="https://img.shields.io/badge/WhatsApp-000000?style=for-the-badge&logo=whatsapp&logoColor=25D366"/>
-</a>
-
-<a href="YOUR_PORTFOLIO_URL">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://github.com/amosndelembi">
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 Developer Mindset
-
-*"Learn continuously. Build consistently. Improve every day."*
-
-**Thank you for visiting my profile!**
-
-⭐ Feel free to explore my repositories.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:111827,100:2563EB&height=120&section=footer"/>
-
-</div>
+<!-- ANIMATED BOTTOM BORDER -->
+<img width="100%" src="./border-top.svg" alt="" />
