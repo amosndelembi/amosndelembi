@@ -14,12 +14,12 @@
 <div align="center">
 
 <a href="https://github.com/Nicholauswarobi">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003b00,100:00ff41&height=280&section=header&text=NICHOLAUS%20NUNGU&fontSize=52&fontColor=00ff41&animation=fadeIn&fontAlignY=40&desc=FULLSTACK%20DEVELOPER&descAlignY=60&descSize=26&descColor=7dffa0" alt="banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003b00,100:00ff41&height=280&section=header&text=AMOS%20NDELEMBI&fontSize=52&fontColor=00ff41&animation=fadeIn&fontAlignY=40&desc=FULLSTACK%20DEVELOPER&descAlignY=60&descSize=26&descColor=7dffa0" alt="banner" />
 </a>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=38&pause=1000&color=00FF41&center=true&vCenter=true&width=800&height=70&lines=Hi%2C+I'm+Nicholaus+Nungu+%F0%9F%91%8B" alt="typing name" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=38&pause=1000&color=00FF41&center=true&vCenter=true&width=800&height=70&lines=Hi%2C+I'm+Amos+Ndelembi+%F0%9F%91%8B" alt="typing name" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=800&color=7DFFA0&center=true&vCenter=true&width=750&height=45&lines=Fullstack+Developer+%F0%9F%92%BB;Problem+Solver+%F0%9F%A7%A9;Open-Source+Enthusiast+%F0%9F%92%9A;Technology+Lover+%E2%9A%A1;Always+Building%2C+Always+Learning+%F0%9F%94%A5" alt="typing roles" />
 
@@ -92,7 +92,7 @@
 <td align="center">
 <img src="https://skillicons.dev/icons?i=django" width="42" title="Django"/>
 <img src="https://skillicons.dev/icons?i=react" width="42" title="React"/>
-<img src="https://skillicons.dev/icons?i=vue" width="42" title="Vue"/>
+<!-- <img src="https://skillicons.dev/icons?i=vue" width="42" title="Vue"/> -->
 <br/>
 <img src="https://skillicons.dev/icons?i=next" width="42" title="Next.js"/>
 <img src="https://skillicons.dev/icons?i=flutter" width="42" title="Flutter"/>
@@ -100,7 +100,7 @@
 <td align="center">
 <img src="https://skillicons.dev/icons?i=vscode" width="42" title="VS Code"/>
 <img src="https://skillicons.dev/icons?i=androidstudio" width="42" title="Android Studio"/>
-<img src="https://skillicons.dev/icons?i=pycharm" width="42" title="PyCharm"/>
+<!-- <img src="https://skillicons.dev/icons?i=pycharm" width="42" title="PyCharm"/> -->
 <br/>
 <img src="https://skillicons.dev/icons?i=qt" width="42" title="Qt Creator"/>
 <img src="https://skillicons.dev/icons?i=idea" width="42" title="IntelliJ IDEA"/>
@@ -108,7 +108,7 @@
 <td align="center">
 <img src="https://skillicons.dev/icons?i=git" width="42" title="Git"/>
 <img src="https://skillicons.dev/icons?i=github" width="42" title="GitHub"/>
-<img src="https://skillicons.dev/icons?i=nodejs" width="42" title="Node.js"/>
+<!-- <img src="https://skillicons.dev/icons?i=nodejs" width="42" title="Node.js"/> -->
 <br/>
 <img src="https://skillicons.dev/icons?i=cmake" width="42" title="CMake"/>
 <img src="https://skillicons.dev/icons?i=tailwind" width="42" title="Tailwind"/>
@@ -116,7 +116,7 @@
 <td align="center">
 <img src="https://skillicons.dev/icons?i=postgres" width="42" title="PostgreSQL"/>
 <img src="https://skillicons.dev/icons?i=mysql" width="42" title="MySQL"/>
-<img src="https://skillicons.dev/icons?i=firebase" width="42" title="Firebase"/>
+<!-- <img src="https://skillicons.dev/icons?i=firebase" width="42" title="Firebase"/> -->
 <br/>
 <img src="https://skillicons.dev/icons?i=supabase" width="42" title="Supabase"/>
 <img src="https://avatars.githubusercontent.com/u/77690634?s=200&v=4" width="42" title="Neon"/>
@@ -133,12 +133,12 @@
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00FF41&center=true&vCenter=true&width=450&height=50&lines=%F0%9F%93%8A+GitHub+Stats" alt="stats title" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nicholauswarobi&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0a0f0a&title_color=00ff41&icon_color=00ff41&text_color=7dffa0" alt="stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nicholauswarobi&layout=compact&langs_count=8&hide_border=true&bg_color=0a0f0a&title_color=00ff41&text_color=7dffa0" alt="top langs" />
+<!-- <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nicholauswarobi&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0a0f0a&title_color=00ff41&icon_color=00ff41&text_color=7dffa0" alt="stats" /> -->
+<!-- <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nicholauswarobi&layout=compact&langs_count=8&hide_border=true&bg_color=0a0f0a&title_color=00ff41&text_color=7dffa0" alt="top langs" /> -->
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=Nicholauswarobi&hide_border=true&background=0a0f0a&stroke=00b32c&ring=00ff41&fire=00ff41&currStreakLabel=7dffa0&sideLabels=7dffa0&dates=4c9a5f&sideNums=00ff41&currStreakNum=00ff41&dayLabels=00ff41" alt="streak" />
+<img width="70%" src="https://streak-stats.demolab.com/?user=Amosndelembi&hide_border=true&background=0a0f0a&stroke=00b32c&ring=00ff41&fire=00ff41&currStreakLabel=7dffa0&sideLabels=7dffa0&dates=4c9a5f&sideNums=00ff41&currStreakNum=00ff41&dayLabels=00ff41" alt="streak" />
 
 </div>
 
@@ -149,7 +149,7 @@
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00FF41&center=true&vCenter=true&width=600&height=50&lines=%F0%9F%93%88+Contribution+Activity" alt="activity title" />
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nicholauswarobi&bg_color=0a0f0a&color=00ff41&line=00ff41&point=7dffa0&area=true&hide_border=true" alt="activity" />
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Amosndelembi&bg_color=0a0f0a&color=00ff41&line=00ff41&point=7dffa0&area=true&hide_border=true" alt="activity" />
 
 </div>
 
