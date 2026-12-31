@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="130" viewBox="0 0 880 130" fill="none">
+  <style>
+    .card  { fill:#0a0f0a; stroke:#00ff41; stroke-width:1.4; }
+    .title { fill:#00ff41; font:700 12px 'JetBrains Mono',monospace; text-anchor:middle; }
+    .rank  { fill:#eaffea; font:800 22px 'JetBrains Mono',monospace; text-anchor:middle; }
+    .sub   { fill:#7dffa0; font:600 9px 'JetBrains Mono',monospace; text-anchor:middle; }
+    .card  { animation: pulse 2s ease-in-out infinite; }
+    @keyframes pulse { 0%,100%{stroke:#005c1a;} 50%{stroke:#00ff41;} }
+  </style>
+  <rect width="880" height="130" fill="#050805"/>
+  <g transform="translate(6,10)"><rect class="card" width="102" height="110" rx="6"/><text class="title" x="51" y="22">MultiLang</text><text class="rank" x="51" y="60">S</text><text class="sub" x="51" y="88">Rainbow User</text><text class="sub" x="51" y="100">18 pt</text></g>
+  <g transform="translate(115,10)"><rect class="card" width="102" height="110" rx="6"/><text class="title" x="51" y="22">Followers</text><text class="rank" x="51" y="60">A</text><text class="sub" x="51" y="88">Rising Star</text><text class="sub" x="51" y="100">17 pt</text></g>
+  <g transform="translate(224,10)"><rect class="card" width="102" height="110" rx="6"/><text class="title" x="51" y="22">Commits</text><text class="rank" x="51" y="60">S</text><text class="sub" x="51" y="88">Committer</text><text class="sub" x="51" y="100">1.4k pt</text></g>
+  <g transform="translate(333,10)"><rect class="card" width="102" height="110" rx="6"/><text class="title" x="51" y="22">Stars</text><text class="rank" x="51" y="60">A</text><text class="sub" x="51" y="88">Stargazer</text><text class="sub" x="51" y="100">—</text></g>
+  <g transform="translate(442,10)"><rect class="card" width="102" height="110" rx="6"/><text class="title" x="51" y="22">PullReq</text><text class="rank" x="51" y="60">A</text><text class="sub" x="51" y="88">Contributor</text><text class="sub" x="51" y="100">—</text></g>
+  <g transform="translate(551,10)"><rect class="card" width="102" height="110" rx="6"/><text class="title" x="51" y="22">Reviews</text><text class="rank" x="51" y="60">B</text><text class="sub" x="51" y="88">Reviewer</text><text class="sub" x="51" y="100">—</text></g>
+  <g transform="translate(660,10)"><rect class="card" width="102" height="110" rx="6"/><text class="title" x="51" y="22">Repos</text><text class="rank" x="51" y="60">A</text><text class="sub" x="51" y="88">Repo Creator</text><text class="sub" x="51" y="100">—</text></g>
+  <g transform="translate(769,10)"><rect class="card" width="102" height="110" rx="6"/><text class="title" x="51" y="22">Experience</text><text class="rank" x="51" y="60">B</text><text class="sub" x="51" y="88">Dev</text><text class="sub" x="51" y="100">—</text></g>
+</svg>

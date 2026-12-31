@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="12" viewBox="0 0 900 12">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"  stop-color="#003b00"/>
+      <stop offset="50%" stop-color="#00ff41"/>
+      <stop offset="100%" stop-color="#003b00"/>
+      <animate attributeName="x1" values="-100%;100%" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;200%"   dur="3s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="0" y="5" width="900" height="2" fill="url(#g)" filter="url(#glow)"/>
+  <circle cx="450" cy="6" r="3" fill="#00ff41" filter="url(#glow)">
+    <animate attributeName="cx" values="0;900;0" dur="4s" repeatCount="indefinite"/>
+  </circle>
+</svg>
